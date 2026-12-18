@@ -1,4 +1,9 @@
 # lotmatiq-tender-statistics
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25386318.svg)](https://doi.org/10.5281/zenodo.25386318)
+
+Cite as: Lotmatiq, Public tender statistics (FR, UK, DE, ES), https://doi.org/10.5281/zenodo.25386318
+
 Open aggregate statistics on public tenders (FR, UK,DE, ES) by Lotmatiq, CC BY 4.0
  Lotmatiq - public tender statistics (FR, UK, DE, ES)
 
